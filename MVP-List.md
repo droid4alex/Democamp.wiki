@@ -14,7 +14,7 @@
 5. Message Board (02/16/2021, 2 days)
 	+ Users can post questions on a message board
 	+ Users can respond with comments/answers
-6. Schedule (02/17/2021, 1 days)
+6. Schedule (02/18/2021, 1.5 days)
 	+ Users can view their daily, weekly, or monthly schedule
 7. Production README (02/19/2021, 0.5 days)
 	+ Finalize production readme
