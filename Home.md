@@ -1,4 +1,5 @@
 # Welcome to the Democamp wiki!
+### Democamp is a Basecamp clone for users to create team & project to-do lists, messages, & schedules.
 ***
 * [MVP List](https://github.com/droid4alex/Democamp/wiki/MVP-List)
 * [Schema](https://github.com/droid4alex/Democamp/wiki/Schema)
