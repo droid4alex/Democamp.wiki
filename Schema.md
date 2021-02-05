@@ -21,12 +21,9 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `description`        | string    | not null                       |
-| `member_id`          | integer   | not null, indexed, foreign key |
+| `is_team`            | boolean   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
-
-+ `member_id` references `users`
-+ index on `member_id`
 
 ## `todos`
 | column name          | data type | details                        |
@@ -68,3 +65,13 @@
 
 + `message_id` references `messages`, `author_id` references `users`
 + index on `message_id`, `author_id`
+
+## `user-project`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `user-id`            | integer   | not null, primary key          |
+| `project-id`         | integer   | not null, primary key          |
+
++ `user-id` references `users`, `project_id` references `projects`
++ index on `user-id`, `project_id`
