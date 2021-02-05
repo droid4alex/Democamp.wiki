@@ -38,7 +38,6 @@
 | `status`             | boolean   | not null                       |
 | `team_id`            | integer   | not null, indexed, foreign key |
 | `assignee_id`        | string    | not null, indexed, foreign key |
-| `due_date  `         | datetime  | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -95,7 +94,6 @@
 | `status`             | boolean   | not null                       |
 | `project_id`         | integer   | not null, indexed, foreign key |
 | `assignee_id`        | string    | not null, indexed, foreign key |
-| `due_date  `         | datetime  | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
