@@ -29,8 +29,6 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
 
 ## `todos`
 | column name          | data type | details                        |
@@ -72,13 +70,3 @@
 
 + `message_id` references `messages`, `author_id` references `users`
 + index on `message_id`, `author_id`
-
-## `user-project`
-| column name          | data type | details                        |
-|:---------------------|:---------:|:-------------------------------|
-| `id`                 | integer   | not null, primary key          |
-| `user-id`            | integer   | not null, primary key          |
-| `project-id`         | integer   | not null, primary key          |
-
-+ `user-id` references `users`, `project_id` references `projects`
-+ index on `user-id`, `project_id`
