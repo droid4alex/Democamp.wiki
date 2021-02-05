@@ -18,13 +18,13 @@
     projects:{
       1: {
         id: 1,
-        name: "HR Dept",
-        description: "testing, testing"
+        title: "Update system",
+        description: "Ongoing system updates"
       },
       2: {
         id: 2,
-        name: "Finance Dept",
-        description: "finance team"
+        title: "Customer outreach",
+        description: "Gather valued customers and feedback"
       },
     },
     todos:{
