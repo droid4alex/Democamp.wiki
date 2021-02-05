@@ -5,5 +5,13 @@
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-
-//TBD: finish writing frontend routes
++ `/users/:userId`
+  + `UserProfile`
++ `/teams/:teamId`
+  + `TeamComponent`
++ `/projects/:projectId`
+  + `ProjectComponent`
++ `/todos/:todoId`
+  + `TodoComponent`
++ `/posts/:postId`
+  + `PostComponent`
