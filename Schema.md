@@ -25,7 +25,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `member_id` references `users` (each project has_many users)
++ `member_id` references `users`
 + index on `member_id`
 
 ## `todos`
@@ -40,7 +40,7 @@
 | `start_date`         | datetime  | not null                       |
 | `end_date`           | datetime  | not null                       |
 
-+ project_id references `projects`, `assignee_id` references `users` (each todo has_one project & has_one assignee)
++ project_id references `projects`, `assignee_id` references `users`
 + index on `project_id`, `assignee_id`
 
 ## `messages`
@@ -54,7 +54,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ project_id references `projects`, `author_id` references `users` (each message has_one project & has_one author)
++ project_id references `projects`, `author_id` references `users`
 + index on `project_id`, `author_id`
 
 ## `replies`
@@ -66,5 +66,5 @@
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 
-+ `message_id` references `messages`, `author_id` references `users` (each reply has_one original & has_one author)
++ `message_id` references `messages`, `author_id` references `users`
 + index on `message_id`, `author_id`
