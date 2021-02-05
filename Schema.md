@@ -34,7 +34,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
-| `body`               | string    | not null                       |
+| `body`               | text      | not null                       |
 | `status`             | boolean   | not null                       |
 | `team_id`            | integer   | not null, indexed, foreign key |
 | `assignee_id`        | string    | not null, indexed, foreign key |
@@ -48,8 +48,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `title`              | string    | not null                       |
-| `body`               | string    | not null                       |
+| `body`               | text      | not null                       |
 | `team_id`            | integer   | not null, indexed, foreign key |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
@@ -62,14 +61,14 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `title`              | string    | not null                       |
-| `body`               | string    | not null                       |
+| `body`               | text      | not null                       |
 | `post_id`            | integer   | not null, indexed, foreign key |
+| `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `post_id` references `team_posts`
-+ index on `post_id`
++ `post_id` references `team_posts`, `author_id` references `users`
++ index on `post_id`, `author_id`
 
 ## `projects`
 | column name          | data type | details                        |
@@ -90,7 +89,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
-| `body`               | string    | not null                       |
+| `body`               | text      | not null                       |
 | `status`             | boolean   | not null                       |
 | `project_id`         | integer   | not null, indexed, foreign key |
 | `assignee_id`        | string    | not null, indexed, foreign key |
@@ -118,11 +117,11 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `title`              | string    | not null                       |
-| `body`               | string    | not null                       |
+| `body`               | text      | not null                       |
 | `post_id`            | integer   | not null, indexed, foreign key |
+| `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `post_id` references `project_posts`
-+ index on `post_id`
++ `post_id` references `project_posts`, `author_id` references `users`
++ index on `post_id`, `author_id`
