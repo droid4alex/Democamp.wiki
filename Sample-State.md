@@ -134,5 +134,5 @@
   },
   session: {
     currentUserId: 1
-  }
+  },
 }
