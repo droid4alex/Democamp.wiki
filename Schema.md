@@ -15,27 +15,12 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 
-## `teams`
-| column name          | data type | details                        |
-|:---------------------|:---------:|:-------------------------------|
-| `id`                 | integer   | not null, primary key          |
-| `name`               | string    | not null                       |
-| `description`        | string    | not null                       |
-| `owner_id`           | integer   | not null                       |
-| `member_id`          | integer   | not null, indexed, foreign key |
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
-
-+ `member_id` references `users`
-+ index on `member_id`
-
 ## `projects`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `description`        | string    | not null                       |
-| `owner_id`           | integer   | not null                       |
 | `member_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
@@ -43,47 +28,7 @@
 + `member_id` references `users`
 + index on `member_id`
 
-## `team_todos`
-| column name          | data type | details                        |
-|:---------------------|:---------:|:-------------------------------|
-| `id`                 | integer   | not null, primary key          |
-| `title`              | string    | not null                       |
-| `body`               | text      | not null                       |
-| `status`             | boolean   | not null                       |
-| `team_id`            | integer   | not null, indexed, foreign key |
-| `assignee_id`        | string    | not null, indexed, foreign key |
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
-
-+ `team_id` references `teams`, `assignee_id` references `users`
-+ index on `team_id`, `assignee_id`
-
-## `team_posts`
-| column name          | data type | details                        |
-|:---------------------|:---------:|:-------------------------------|
-| `id`                 | integer   | not null, primary key          |
-| `body`               | text      | not null                       |
-| `team_id`            | integer   | not null, indexed, foreign key |
-| `author_id`          | integer   | not null, indexed, foreign key |
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
-
-+ `team_id` references `teams`, `author_id` references `users`
-+ index on `team_id`, `author_id`
-
-## `team_replies`
-| column name          | data type | details                        |
-|:---------------------|:---------:|:-------------------------------|
-| `id`                 | integer   | not null, primary key          |
-| `body`               | text      | not null                       |
-| `post_id`            | integer   | not null, indexed, foreign key |
-| `author_id`          | integer   | not null, indexed, foreign key |
-| `created_at`         | datetime  | not null                       |
-
-+ `post_id` references `team_posts`, `author_id` references `users`
-+ index on `post_id`, `author_id`
-
-## `project_todos`
+## `todos`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -92,34 +37,34 @@
 | `status`             | boolean   | not null                       |
 | `project_id`         | integer   | not null, indexed, foreign key |
 | `assignee_id`        | string    | not null, indexed, foreign key |
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
+| `start_date`         | datetime  | not null                       |
+| `end_date`           | datetime  | not null                       |
 
-+ `project_id` references `projects`, `assignee_id` references `users`
++ project_id references `projects`, `assignee_id` references `users`
 + index on `project_id`, `assignee_id`
 
-## `project_posts`
+## `messages`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
-| `body`               | string    | not null                       |
+| `body`               | text      | not null                       |
 | `project_id`         | integer   | not null, indexed, foreign key |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `project_id` references `projects`, `author_id` references `users`
++ project_id references `projects`, `author_id` references `users`
 + index on `project_id`, `author_id`
 
-## `project_replies`
+## `replies`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `body`               | text      | not null                       |
-| `post_id`            | integer   | not null, indexed, foreign key |
+| `message_id`         | integer   | not null, indexed, foreign key |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 
-+ `post_id` references `project_posts`, `author_id` references `users`
-+ index on `post_id`, `author_id`
++ `message_id` references `messages`, `author_id` references `users`
++ index on `message_id`, `author_id`
