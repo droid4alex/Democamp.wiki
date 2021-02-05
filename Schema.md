@@ -22,8 +22,12 @@
 | `name`               | string    | not null                       |
 | `description`        | string    | not null                       |
 | `owner_id`           | integer   | not null                       |
+| `member_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
+
++ `member_id` references `users`
++ index on `member_id`
 
 ## `projects`
 | column name          | data type | details                        |
@@ -32,8 +36,12 @@
 | `title`              | string    | not null                       |
 | `description`        | string    | not null                       |
 | `owner_id`           | integer   | not null                       |
+| `member_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
+
++ `member_id` references `users`
++ index on `member_id`
   
 ## `team_todos`
 | column name          | data type | details                        |
