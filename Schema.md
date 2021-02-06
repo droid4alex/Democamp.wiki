@@ -21,8 +21,6 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `description`        | string    | not null                       |
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
 
 ## `teams`
 | column name          | data type | details                        |
