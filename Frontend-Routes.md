@@ -7,12 +7,13 @@
   + `SessionForm`
 + `/users/:userId`
   + `UserProfile`
-+ `/teams/:teamId`
-  + `TeamComponent`
 + `/projects/:projectId`
-  + `ProjectComponent`
+  + `ProjectContainer`
+    + `ProjectHeader`
+    + `ProjectDetail`
 + `/todos/:todoId`
-  + `TodoComponent`
-+ `/posts/:postId`
-  + `PostComponent`
-  + `RepliesComponent`
+  + `TodoList`
++ `/messages/:messageId`
+  + `MessageContainer`
+    + `MessageList`
+      + `MessageItem`
