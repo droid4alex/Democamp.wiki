@@ -5,6 +5,8 @@
   + `SessionForm`
 + `/signup`
   + `SessionForm`
++ `/projects/`
+  + `ProjectList`
 + `/users/:userId`
   + `UserProfile`
 + `/projects/:projectId`
@@ -16,4 +18,7 @@
 + `/messages/:messageId`
   + `MessageContainer`
     + `MessageList`
-      + `MessageItem`
+      + `MessageDetail`
+      + `MessageReply`
++ `/projects/:projectId/schedule`
+  + `ScheduleDetail`
