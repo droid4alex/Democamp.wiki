@@ -79,7 +79,7 @@
     loading: true/false
   },
   errors:{
-    login: ["Invalid email or password"]
+    session: ["Invalid email or password"]
   },
   session: {
     currentUserId: 1
