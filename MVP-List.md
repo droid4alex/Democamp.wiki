@@ -10,7 +10,7 @@
 	+ Users can create, modify and remove projects
 4. To-dos (02/14/2021, 2 days)
 	+ Users have a to-do list for every project
-	+ Users can create and remove to-dos
+	+ Users can create, modify and remove to-dos
 5. Message Board (02/16/2021, 2 days)
 	+ Users have a message board for every project
 	+ Users can create, modify and remove messages
