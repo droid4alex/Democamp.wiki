@@ -29,11 +29,11 @@
 
 ### `messages`
 + `GET /api/messages` - returns relevant messages
-+ `GET /api/messages/:id` - returns message
-+ `POST /api/messages` - create a message
-+ `PATCH /api/messages/:id` - edit a message
-+ `DELETE /api/messages/:id` - remove a message
++ `GET /api/messages/:id` - returns a specific message
++ `POST /api/messages` - creates a message
++ `PATCH /api/messages/:id` - edits a message
++ `DELETE /api/messages/:id` - removes a message
 
 ### `replies`
 + `POST /api/replies` - creates a reply
-+ `DELETE /api/replies` - creates a reply
++ `DELETE /api/replies` - removes a reply
