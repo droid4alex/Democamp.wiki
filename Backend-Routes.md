@@ -14,14 +14,9 @@
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
-### `teams`
-+ `GET /api/teams` - returns relevant teams (filtered by `data`/`params`)
-+ `POST /api/teams` - creates a team
-+ `PATCH /api/teams/:id` - edit a team
-+ `DELETE /api/teams/:id` - remove a team
-
 ### `projects`
 + `GET /api/projects` - returns relevant projects (filtered by `data`/`params`)
++ `GET /api/projects/:id` - returns a specific project
 + `POST /api/projects` - creates a project
 + `PATCH /api/projects/:id` - edit a project
 + `DELETE /api/projects/:id` - remove a project
@@ -33,12 +28,12 @@
 + `PATCH /api/todos/:id` - edit a todo
 + `DELETE /api/todos/:id` - remove a todo
 
-### `posts`
-+ `GET /api/posts` - returns relevant posts (filtered by `data`/`params`)
-+ `GET /api/posts/:id` - returns post
-+ `POST /api/posts` - creates a post
-+ `PATCH /api/posts/:id` - edit a post
-+ `DELETE /api/posts/:id` - remove a post
+### `messages`
++ `GET /api/messages` - returns relevant messages(filtered by `data`/`params`)
++ `GET /api/messages/:id` - returns message
++ `POST /api/messages` - creates a message
++ `PATCH /api/messages/:id` - edit a message
++ `DELETE /api/messages/:id` - remove a message
 
 ### `replies`
 + `GET /api/replies` - returns relevant replies (filtered by `data`/`params`)
