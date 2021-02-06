@@ -37,12 +37,10 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
-| `body`               | text      | not null                       |
 | `status`             | boolean   | not null                       |
 | `project_id`         | integer   | not null, indexed, foreign key |
 | `assignee_id`        | integer   | not null, indexed, foreign key |
-| `start_date`         | datetime  | not null                       |
-| `end_date`           | datetime  | not null                       |
+| `due_date`           | datetime  | not null                       |
 
 + project_id references `projects`, `assignee_id` references `users`
 + index on `project_id`, `assignee_id`
