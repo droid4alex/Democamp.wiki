@@ -60,7 +60,7 @@
         project_id: 2,
         author_id: 2
       },
-    }
+    },
     replies:{
       1: {
         id: 1,
