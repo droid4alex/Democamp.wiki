@@ -10,11 +10,13 @@
 	+ Users can delete to-dos
 4. Home View (02/14/2021, 2 days)
 	+ Users have a navigation bar
-	+ Users have a dashboard that lists all projects
+	+ Users have a dashboard for projects
 5. Message Board (02/16/2021, 2 days)
-	+ Users can post questions on message board
-	+ Users can reply to posts with comments/answers
+	+ Users have a message board for every project
+	+ Users can post messages
+	+ Users can reply to messages
 6. Schedule (02/18/2021, 1.5 days)
 	+ Users have a monthly schedule for project to-dos
+	+ Users can view start date and end date of to-dos in monthly schedule
 7. Production README (02/19/2021, 0.5 days)
 	+ Finalize production readme
