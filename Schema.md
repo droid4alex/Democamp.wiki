@@ -42,7 +42,7 @@
 | `body`               | text      | not null                       |
 | `status`             | boolean   | not null                       |
 | `project_id`         | integer   | not null, indexed, foreign key |
-| `assignee_id`        | string    | not null, indexed, foreign key |
+| `assignee_id`        | integer   | not null, indexed, foreign key |
 | `start_date`         | datetime  | not null                       |
 | `end_date`           | datetime  | not null                       |
 
