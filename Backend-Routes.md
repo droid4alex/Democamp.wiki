@@ -21,6 +21,9 @@
 + `PATCH /api/projects/:id` - edits a project
 + `DELETE /api/projects/:id` - removes a project
 
+### `teams/:id`
++ `GET /api/teams/:id` - returns project team members
+
 ### `todos`
 + `GET /api/todos` - returns relevant todos
 + `POST /api/todos` - creates a todo
