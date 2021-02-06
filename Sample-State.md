@@ -31,7 +31,6 @@
       1: {
         id: 1,
         title: "Recruitment",
-        body: "Hire necessary team members",
         status: false,
         project_id: 1,
         assignee_id: 2
@@ -39,7 +38,6 @@
       2: {
         id: 2,
         title: "Decide on office expenses",
-        body: "Do we need to set aside more budget for office items?",
         status: false,
         project_id: 2,
         assignee_id: 1
@@ -79,7 +77,7 @@
     loading: true/false
   },
   errors:{
-    session: ["Invalid email or password"]
+    login: ["Invalid email or password"]
   },
   session: {
     currentUserId: 1
