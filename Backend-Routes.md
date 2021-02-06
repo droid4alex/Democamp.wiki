@@ -24,6 +24,7 @@
 ### `todos`
 + `GET /api/todos` - returns relevant todos
 + `POST /api/todos` - creates a todo
++ `PATCH /api/todos/:id` - edits a todo
 + `DELETE /api/todos/:id` - removes a todo
 
 ### `messages`
