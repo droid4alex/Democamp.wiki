@@ -4,17 +4,17 @@
 	+ New users can register for a new account
 	+ Users can sign in to their account and sign out
 	+ Guest users can use a guest/demo sign in feature to test the website
-3. To-do Lists (02/12/2021, 2 days)
-	+ Users can create to-do lists
-	+ Users can modify to-do lists
-	+ Users can delete to-do lists
+3. To-dos (02/12/2021, 2 days)
+	+ Users can create to-dos
+	+ Users can modify to-dos
+	+ Users can delete to-dos
 4. Home View (02/14/2021, 2 days)
-	+ Users have a home dashboard showing to-do list area and team area
 	+ Users have a navigation bar
+	+ Users have a dashboard that lists all projects
 5. Message Board (02/16/2021, 2 days)
-	+ Users can post questions on a message board
-	+ Users can respond with comments/answers
+	+ Users can post questions on message board
+	+ Users can reply to posts with comments/answers
 6. Schedule (02/18/2021, 1.5 days)
-	+ Users can view their daily, weekly, or monthly schedule
+	+ Users can view their monthly schedule
 7. Production README (02/19/2021, 0.5 days)
 	+ Finalize production readme
