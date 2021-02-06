@@ -20,3 +20,6 @@
 	+ Users can view start date and end date of to-dos in monthly schedule
 7. Production README (02/19/2021, 0.5 days)
 	+ Finalize production readme
+8. BONUS
+	+ Docs & Files
+	+ Live Chat
