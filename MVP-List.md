@@ -15,6 +15,6 @@
 	+ Users can post questions on message board
 	+ Users can reply to posts with comments/answers
 6. Schedule (02/18/2021, 1.5 days)
-	+ Users can view their monthly schedule
+	+ Users have a monthly schedule for project to-dos
 7. Production README (02/19/2021, 0.5 days)
 	+ Finalize production readme
