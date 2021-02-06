@@ -28,6 +28,11 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
+| `project_id`         | integer   | not null, indexed, foreign key |
+| `member_id`          | integer   | not null, indexed, foreign key |
+
++ project_id references `projects`, `member_id` references `users`
++ index on `project_id`, `member_id`
 
 ## `todos`
 | column name          | data type | details                        |
