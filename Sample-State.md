@@ -43,7 +43,7 @@
         assignee_id: 1
       },
   },
-    posts:{
+    messages:{
       1: {
         id: 1,
         title: "Who to recruit?",
@@ -63,13 +63,13 @@
       1: {
         id: 1,
         body: "Found a potential new advisor, I will draft the interview questions",
-        post_id: 1,
+        message_id: 1,
         author_id: 2
     },
       2: {
         id: 2,
         body: "Company is doing fine, I'm worried about my own finances!",
-        post_id: 2,
+        message_id: 2,
         author_id: 1
     },
   },
