@@ -19,12 +19,24 @@
       1: {
         id: 1,
         title: "Update system",
-        description: "Ongoing system updates"
+        description: "Ongoing system updates",
+        owner_id: 1
       },
       2: {
         id: 2,
         title: "Customer outreach",
         description: "Gather valued customers and feedback"
+        owner_id: 2
+      },
+    },
+    teams:{
+      1: {
+        id: 1,
+        project_id: 1
+      },
+      2: {
+        id: 2,
+        project_id: 2
       },
     },
     todos:{
