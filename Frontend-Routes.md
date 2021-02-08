@@ -5,19 +5,19 @@
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/projects/`
-  + `ProjectList`
 + `/users/:userId`
   + `UserProfile`
++ `/projects/`
+  + `ProjectList`
 + `/projects/:projectId`
   + `ProjectContainer`
     + `ProjectHeader`
     + `ProjectDetail`
   + `TeamMembers`
   + `ScheduleDetail`
-+ `/todos/:todoId`
++ `/projects/:projectId/todos`
   + `TodoList`
-+ `/messages/:messageId`
++ `/projects/:projectId/messages/:messageId`
   + `MessageContainer`
     + `MessageList`
       + `MessageDetail`
