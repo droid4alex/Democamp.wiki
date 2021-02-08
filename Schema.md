@@ -21,7 +21,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `description`        | string    | not null                       |
-| `owner_id`           | integer   |                                |
+| `owner_id`           | integer   | not null                       |
 
 ## `teams`
 | column name          | data type | details                        |
