@@ -13,6 +13,8 @@
   + `ProjectContainer`
     + `ProjectHeader`
     + `ProjectDetail`
+  + `TeamMembers`
+  + `ScheduleDetail`
 + `/todos/:todoId`
   + `TodoList`
 + `/messages/:messageId`
@@ -20,5 +22,3 @@
     + `MessageList`
       + `MessageDetail`
       + `MessageReply`
-+ `/projects/:projectId/schedule`
-  + `ScheduleDetail`
