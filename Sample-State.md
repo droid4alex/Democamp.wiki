@@ -25,7 +25,7 @@
       2: {
         id: 2,
         title: "Customer outreach",
-        description: "Gather valued customers and feedback"
+        description: "Gather valued customers and feedback",
         owner_id: 2
       },
     },
