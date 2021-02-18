@@ -23,6 +23,7 @@
 | `description`        | string    | not null                       |
 | `owner_id`           | integer   | not null                       |
 
++ `owner_id` references `users`
 + index on `title, unique: true`
 
 ## `teams`
