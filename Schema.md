@@ -23,6 +23,8 @@
 | `description`        | string    | not null                       |
 | `owner_id`           | integer   | not null                       |
 
++ index on `title, unique: true`
+
 ## `teams`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
