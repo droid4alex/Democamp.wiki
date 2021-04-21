@@ -1,7 +1,7 @@
 # Welcome to the Democamp wiki!
 ### Democamp is a Basecamp clone (project management app) that features projects, to-dos, message boards, & schedules.
 
-[Democamp Live Site](https://democamp-heroku.herokuapp.com/)
+[Democamp Live Site](https://democamp-app.herokuapp.com/#/)
 
 * [MVP List](https://github.com/droid4alex/Democamp/wiki/MVP-List)
 * [Schema](https://github.com/droid4alex/Democamp/wiki/Schema)
